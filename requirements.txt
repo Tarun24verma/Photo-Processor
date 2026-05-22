@@ -1,0 +1,6 @@
+# Passport Photo Processor - Dependencies
+# Install using: pip install -r requirements.txt
+
+Pillow>=10.1.0              # Image manipulation
+rembg>=2.0.56               # AI background removal
+numpy>=1.24.0               # Numerical computation dependency
